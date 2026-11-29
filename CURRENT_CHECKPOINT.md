@@ -1,5 +1,9 @@
 # Current Public Research Checkpoint — 31 August 2026
 
+> **Latest research-status overlay — 30 November 2026, Gold 5.23:** [Public status note](papers/real1b-gold5-23-2026-11-30/README.md). G3/S3/G5, global Type II and twin-prime infinitude remain OPEN; proved positive twin reserve is 0. This status update does not replace the historical manuscript or claim new analytic certification.
+
+---
+
 > **Latest overlay — 21 November 2026, Gold 4.40-J/X:** [Paper research supplement](papers/real1b-gold4-40-2026-11-21/README.md) · [LaTeX proof-status addendum](papers/real1b-gold4-40-2026-11-21/PROOF_STATUS_ADDENDUM.tex) · [signed claim ledger](papers/real1b-gold4-40-2026-11-21/RESEARCH_LEDGER.md). Gold 4.39-A's completed supplied report describes marked Type-II cancellation, **not** full unmarked H2; deep analytic verification remains outstanding. Gold 4.40-J records a scoped Cauchy no-go and least-factor source reconstruction. Gold 4.40-X records a pointwise rough prime minorant and an **unproved** paired-prime closing condition. Third Gold 4.40 branch was unfinished in the last supplied extract. **No unconditional twin-prime proof, global Type-II closure, or G5 claim.** Draft 16 PDF/TeX and Lean formal banks remain unchanged.
 
 ---

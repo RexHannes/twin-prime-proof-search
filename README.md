@@ -1,13 +1,17 @@
 # Twin Prime Proof Search — Public Research Archive
 
 **Current public manuscript:** Draft 16 (27 August 2026)  
-**Latest research-status overlay:** 23 November 2026 — Gold 4.60 Ford–Maynard joint signed complement. G5 remains open.
+**Latest research-status overlay:** 30 November 2026 — Gold 5.23. G3/S3/G5 remain open.
 
 This repository is an exploratory fixed-shift / Ford–Maynard / Twin-Prime research archive. It does **not** claim a proof of the Twin Prime Conjecture.
 
 Historical reports remain available as records of their own runs. The living current status and dependency graph are project-local; older mixed-project material in Git history is noncontrolling.
 
 ## Latest research checkpoint
+
+[Gold 5.23 — 30 November 2026 research-status overlay](papers/real1b-gold5-23-2026-11-30/README.md): the programme remains an open proof search; no proved positive twin-prime reserve. Detailed working material remains in the private research archive. Existing public manuscripts and formal banks are unchanged.
+
+### Earlier formal checkpoint — Gold 4.60
 
 The Gold 4.60 FM route now has a runnable conditional Lean endpoint for the Gold 4.57–4.59 joint signed chain. It includes the original joint margin of 0.00048 and the stronger conditional boxwise margin of 0.00207. Both require an independent bound on the literal complement together with its prime companion. [Exact source, remaining assumptions and theorem ledger](formalisation/real1b-2026-11-22/FM-CLOSING.md)
 
